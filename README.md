@@ -70,6 +70,13 @@ I own the medical equipment line at a US medical supplies business, from market 
 
 This work demonstrates market research, product selection, supplier negotiation, e-commerce setup, go-to-market planning and sales.
 
+## Samples
+- [PM backlog, roadmap and PRD template](https://github.com/Ranaelsayed/pm-backlog-roadmap-template): fictional example of how I structure a backlog, roadmap and PRD.
+- [Bid-tracking workflow sample](https://github.com/Ranaelsayed/bid-tracking-workflow-sample): fictional example of a bid-review workflow, with human review of every submission decision.
+
+## Portfolio
+[Case studies: Health E, OptiLens, Big Ben](https://files.instinct.com/n1varnfdedrx-rana-elsayed-healthcare-product-manager)
+
 ## How I work
 - Product strategy and roadmaps
 - Agile and Scrum, backlog and KPI reviews
