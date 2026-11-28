@@ -5,12 +5,6 @@
 I connect clinical needs, operations and technology to build healthcare products people use. Here are the products and operations I worked on, with my role and what came of it.
 
 - **Focus:** Healthcare and digital health products
-
-**Healthcare & Digital Health Product Manager | Built Health E from concept to launch | Product strategy, Agile & cross-functional collaboration**
-
-I connect clinical needs, operations and technology to build healthcare products people use. Here are the products and operations I worked on, with my role and what came of it.
-
-- **Focus:** Healthcare and digital health products
 - **Current role:** Lead Product Manager, Big Ben Medical Supplies
 - **Education:** MBA (2020), DBA (2024)
 - **Location:** Alexandria, Egypt, working remotely
