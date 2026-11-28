@@ -5,6 +5,12 @@
 I connect clinical needs, operations and technology to build healthcare products people use. Here are the products and operations I worked on, with my role and what came of it.
 
 - **Focus:** Healthcare and digital health products
+
+**Healthcare & Digital Health Product Manager | Built Health E from concept to launch | Product strategy, Agile & cross-functional collaboration**
+
+I connect clinical needs, operations and technology to build healthcare products people use. Here are the products and operations I worked on, with my role and what came of it.
+
+- **Focus:** Healthcare and digital health products
 - **Current role:** Lead Product Manager, Big Ben Medical Supplies
 - **Education:** MBA (2020), DBA (2024)
 - **Location:** Alexandria, Egypt, working remotely
@@ -20,7 +26,7 @@ I connect clinical needs, operations and technology to build healthcare products
 
 ### 2. OptiLens (optical marketplace, 2018 to 2021)
 - **Context:** An app that listed partner optical stores, during COVID-19.
-- **My role:** Founder and Executive Director, Product and Digital Transformation.
+- **My role:** Partner and Executive Director, Product and Digital Transformation.
 - **What I did:** Designed the roadmap that turned the app from a directory into an e-commerce marketplace. Managed vendors, procurement and supplier negotiations, and coordinated product marketing.
 - **Result:** Annual sales up 20% compared with the previous year.
 
