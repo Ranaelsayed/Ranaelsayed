@@ -75,7 +75,7 @@ This work demonstrates market research, product selection, supplier negotiation,
 - [Bid-tracking workflow sample](https://github.com/Ranaelsayed/bid-tracking-workflow-sample): fictional example of a bid-review workflow, with human review of every submission decision.
 
 ## Portfolio
-[Case studies: Health E, OptiLens, Big Ben](https://files.instinct.com/n1varnfdedrx-rana-elsayed-healthcare-product-manager)
+[Case studies: Health E, OptiLens, Big Ben, Nadarty and KEKO](https://ranaelsayed.github.io/portfolio/)
 
 ## How I work
 - Product strategy and roadmaps
